@@ -60,9 +60,9 @@ Para indexar o CSV com o conteúdo dos DOCs, basta utilizar a api do Solr:
 
 http://localhost:8080/solr/docsolr/update/csv?stream.file=/home/rafa/Downloads/saidas/saida001.csv&commit=true&header=true&fieldnames=id,data,retranca,tipo_conteudo,secretaria,orgao,texto&stream.contentType=text/csv;charset=utf-8
 
-- Se o arquivo não possui o nome dos campos, então header=false.
+- Se o arquivo não possui o nome dos campos, então header=false;
 
-- id e não ID (isso ajudou na integração com a biblioteca Blacklight).
+- id e não ID (isso ajudou na integração com a biblioteca Blacklight);
 
 - Pelos meus testes iniciais, consegui indexar um arquivo de dezenas de mb desta forma, então é
 recomendável criar vários arquivos de no máximo algumas dezenas de mb e indexá-los através da api do solr.
